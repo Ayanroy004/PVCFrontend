@@ -1,7 +1,7 @@
 import { useState, useRef } from "react";
 import "./App.css";
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = "https://pvc-backend-2u2z.onrender.com/";
 
 function App() {
   const [data, setData] = useState(null);
